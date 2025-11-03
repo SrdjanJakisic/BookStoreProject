@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.API", "BookStore.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.DataAccess", "BookStore.DataAccess\BookStore.DataAccess.csproj", "{ECA24122-2F4E-4EC2-ACFB-D9118C783854}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Models", "BookStore.Models\BookStore.Models.csproj", "{F248D5E5-0E38-4F99-B26E-22A750A44247}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{ECA24122-2F4E-4EC2-ACFB-D9118C783854}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ECA24122-2F4E-4EC2-ACFB-D9118C783854}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ECA24122-2F4E-4EC2-ACFB-D9118C783854}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F248D5E5-0E38-4F99-B26E-22A750A44247}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F248D5E5-0E38-4F99-B26E-22A750A44247}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F248D5E5-0E38-4F99-B26E-22A750A44247}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F248D5E5-0E38-4F99-B26E-22A750A44247}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
